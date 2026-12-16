@@ -2,9 +2,16 @@
   "name": "dpbot-app",
   "version": "1.0.0",
   "private": true,
-  "description": "Sample app for the Dependabot auto-merge PoC. Its CI is the shared reusable workflow.",
+  "description": "Sample app for the Dependabot auto-merge PoC. Its CI is the shared reusable workflow. Dependencies are deliberately old and exactly pinned so Dependabot opens npm PRs.",
   "license": "UNLICENSED",
   "scripts": {
     "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "0.21.1",
+    "express": "4.17.1",
+    "lodash": "4.17.15",
+    "minimist": "1.2.5",
+    "uuid": "3.4.0"
   }
 }

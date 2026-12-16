@@ -11,3 +11,27 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - "github-actions"
+
+  # npm dependencies (package.json). Deliberately old exact pins, so Dependabot keeps opening npm PRs.
+  # Sandbox: no cooldown on purpose.
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    groups:
+      npm-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      npm-major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+    open-pull-requests-limit: 10
+    labels:
+      - "npm"
