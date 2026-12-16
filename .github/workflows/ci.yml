@@ -12,6 +12,6 @@ permissions:
 jobs:
   # The job id is part of the check name: this PR check is reported as "ci / checks".
   ci:
-    uses: silentops/dpbot-shared-workflow/.github/workflows/ci.yml@dcc893b0e5a3fd0450f93a3a3a93fbcec99938ba # v1.0.0
+    uses: silentops/dpbot-shared-workflow/.github/workflows/ci.yml@9cf5538a7ff81cfedb2f14bcbbf509ef94736ab3 # v1.1.0
     with:
       node-version: '22'
