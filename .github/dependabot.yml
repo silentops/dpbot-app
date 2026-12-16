@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Bumps of the shared reusable workflow pin (a `uses:` SHA + version comment).
+  # Sandbox: no cooldown on purpose, so a new shared-workflow tag gets a PR immediately.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 5
+    labels:
+      - "github-actions"

@@ -1,0 +1,10 @@
+{
+  "name": "dpbot-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample app for the Dependabot auto-merge PoC. Its CI is the shared reusable workflow.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test"
+  }
+}
