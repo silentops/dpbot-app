@@ -1,2 +1,4 @@
-# Every path needs a human code owner. Workflow files are the sensitive ones.
-* @cdivitotawela
+# Every path needs a code owner: the app developers team.
+# Workflow files and dependabot.yml are the sensitive ones; they are covered by the catch-all.
+# Note: the team must have write access to this repository, otherwise GitHub ignores the entry.
+* @silentops/dpbot-app-developers
